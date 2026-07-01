@@ -1,0 +1,46 @@
+{
+  "name": "content-sdk-layout-inspector",
+  "version": "0.3.0",
+  "description": "Dev-only floating panel that visualizes the Sitecore Content SDK layout (placeholders → components → fields) in Next.js App Router apps, where __NEXT_DATA__ isn't available.",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "prepublishOnly": "npm run build"
+  },
+  "peerDependencies": {
+    "@sitecore-content-sdk/nextjs": ">=2",
+    "react": ">=18"
+  },
+  "devDependencies": {
+    "@sitecore-content-sdk/nextjs": "^2.1.0",
+    "@types/node": "^26.0.0",
+    "@types/react": "^19",
+    "react": "^19",
+    "tsup": "^8",
+    "typescript": "^5"
+  },
+  "keywords": [
+    "sitecore",
+    "content-sdk",
+    "xm-cloud",
+    "nextjs",
+    "app-router",
+    "devtools",
+    "layout"
+  ],
+  "license": "MIT"
+}
